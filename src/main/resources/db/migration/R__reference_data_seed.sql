@@ -2,12 +2,12 @@
 -- Regenerated via ./gradlew :refdata-tool:generateReferenceDataSql from a live
 -- BigQuery query against bigquery-public-data.deps_dev_v1. Flyway re-applies this
 -- file automatically whenever its checksum changes -- no version bump needed.
--- Generated at: 2026-12-01T15:33:24.098957350Z
+-- Generated at: 2026-12-01T18:49:41.819828282Z
 -- Row counts: MAVEN=10000, NPM=10000, PYPI=10000
 
 TRUNCATE reference_package RESTART IDENTITY;
 
-INSERT INTO reference_data_meta (generated_at) VALUES ('2026-12-01T15:33:24.098957350Z')
+INSERT INTO reference_data_meta (generated_at) VALUES ('2026-12-01T18:49:41.819828282Z')
     ON CONFLICT (singleton) DO UPDATE SET generated_at = EXCLUDED.generated_at;
 
 INSERT INTO reference_package (ecosystem, package_name, dependent_count, popularity_rank)
